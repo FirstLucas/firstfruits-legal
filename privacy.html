@@ -22,18 +22,18 @@
   </header>
   <main>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective date: November 25, 2026 · Last updated: November 25, 2026</p>
-    <p>This policy describes how Firstfruits, published by Lucas Nixon (“I,” “me,” or “we”), handles information in the Firstfruits app for iPhone and iPad. It is written to match how the app actually works today.</p>
-    <p>Short version: Firstfruits does not require an account. Your prayers, journal, prayer list, schedules, and the apps you choose to lock stay on your device. If you subscribe to Firstfruits Plus, Apple processes the payment, and RevenueCat keeps the minimum purchase records needed to unlock Plus and restore it later. The current release does not turn on analytics.</p>
+    <p class="meta">Effective date: November 25, 2026 · Last updated: December 1, 2026</p>
+    <p>This policy describes how Firstfruits, published by Lucas Nixon (“I,” “me,” or “we”), handles information in the Firstfruits app for iPhone. It is written to match how the app actually works today.</p>
+    <p>Short version: Firstfruits does not require an account. Your prayers, journal, prayer list, schedules, and the apps you choose to lock stay on your device. Apple processes any Firstfruits Plus payment. RevenueCat, the service the app uses to check whether you have Plus, starts when the app opens and keeps the minimum purchase records needed to unlock Plus and restore it later. The current release does not turn on analytics.</p>
 
     <h2>1. Who this policy covers</h2>
-    <p>This policy covers the Firstfruits iOS and iPadOS app, including its Screen Time extensions and widget, and this support website. It does not cover Apple, RevenueCat, or other sites you visit from the app or the store.</p>
+    <p>This policy covers the Firstfruits iPhone app, including its Screen Time extensions and widget, and this support website. It does not cover Apple, RevenueCat, or other sites you visit from the app or the store.</p>
 
     <h2>2. No account</h2>
     <p>You do not create a Firstfruits account, and you do not sign in to Firstfruits with email, Apple, or social login. There is no Firstfruits cloud profile for your journal or prayers.</p>
 
     <h2>3. Information that stays on your device</h2>
-    <p>The app stores the following on your iPhone or iPad, not on a Firstfruits server:</p>
+    <p>The app stores the following on your iPhone, not on a Firstfruits server:</p>
     <ul>
       <li>The apps, categories, and websites you choose to lock, and the schedules you set.</li>
       <li>Your prayer list, the one-line journal entries you write, streaks, and weekly report data.</li>
@@ -47,13 +47,12 @@
 
     <h2>5. Purchases and RevenueCat</h2>
     <p>The core app is free. Firstfruits Plus is an optional auto-renewing subscription you buy through the App Store ($4.99 a month or $39.99 a year, each with a 7-day free trial). See the <a href="terms.html">Terms of Use</a> for prices, renewal, and cancellation.</p>
-    <p>If you start a trial or subscribe:</p>
+    <p>How purchases and Plus status are handled:</p>
     <ul>
       <li><strong>Apple</strong> processes the payment using your Apple ID. Firstfruits does not see your card number, bank account, or Apple password.</li>
-      <li><strong>RevenueCat</strong> is used to confirm that your Apple subscription is active, to unlock Plus in the app, and to restore Plus on another device that uses the same Apple ID. RevenueCat may receive an app user identifier, a device identifier, your subscription product (monthly or yearly), and the status and renewal dates of that subscription. RevenueCat’s own policy is at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
+      <li><strong>RevenueCat</strong> starts when the app opens, whether or not you subscribe, so the app can tell whether this Apple ID has Plus. Before any purchase it assigns an anonymous app user identifier and checks for an active subscription; it does not receive your name, email, journal, prayers, or Screen Time choices. If you start a trial or subscribe, RevenueCat is used to confirm that your Apple subscription is active, to unlock Plus in the app, and to restore Plus on another device that uses the same Apple ID. RevenueCat may receive an app user identifier, a device identifier, your subscription product (monthly or yearly), and the status and renewal dates of that subscription. RevenueCat’s own policy is at <a href="https://www.revenuecat.com/privacy">revenuecat.com/privacy</a>.</li>
     </ul>
-    <p>Until a live RevenueCat key is in a release build, the TestFlight app cannot complete a real purchase. This policy describes the intended production practice once Plus is wired.</p>
-    <p>One Plus subscription covers the same Apple ID on iPhone and iPad. Use Restore Purchases in Settings if you reinstall the app or change devices.</p>
+        <p>One Plus subscription covers the same Apple ID on any iPhone signed in with it. Use Restore Purchases in Settings if you reinstall the app or change devices.</p>
 
     <h2>6. Analytics</h2>
     <p>The current release does <strong>not</strong> collect analytics. The app includes optional PostHog code, but it does not run unless two things are both true: the developer turns it on in a specific build, and you opt in inside the app. It is off in current builds (no analytics key, and the feature flag is off). If that ever changes, events would cover things like finishing onboarding or completing a prayer gate. They would not include journal text or the names of people you pray for. This policy will be updated before any release that turns analytics on.</p>
